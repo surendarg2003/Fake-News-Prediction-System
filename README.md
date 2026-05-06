@@ -1,17 +1,9 @@
-Fake News Prediction System
+👨🏻‍✈️Fake News Prediction System
 A machine learning pipeline that classifies news articles as real or fake using TF-IDF vectorisation and classical NLP classifiers. Built with Python, scikit-learn, and NLTK.
 
 🧠 How it works
 Raw news articles are cleaned and preprocessed using NLTK, converted to numerical features via TF-IDF, and classified using Logistic Regression and Multinomial Naïve Bayes — both tuned with 5-fold cross-validated grid search. The best model is selected on a held-out dev set and evaluated once on a final test set.
 Fake.csv + True.csv  →  Clean + Lemmatise  →  TF-IDF  →  LR / NB  →  Predict
-
-📁 Project structure
-Fake-News-Prediction-System/
-├── fake_news_classifier.py   # Main pipeline script
-├── Fake.csv                  # Fake news articles dataset
-├── True.csv                  # Real news articles dataset
-├── requirements.txt          # Python dependencies
-└── README.md
 
 🗂️ Dataset
 FileLabelDescriptionFake.csv0Fake/fabricated news articlesTrue.csv1Verified real news articles
